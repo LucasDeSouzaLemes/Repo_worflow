@@ -2,7 +2,7 @@
 
 ## Sobre o Curso
 
-Bem-vindo(a) ao repositório de exercícios práticos da disciplina de DevOps!
+
 
 O curso de Integração Contínua com GitHub Actions foi pensado para ensinar de maneira teórica e prática o uso das funcionalidades e possibilidades oferecidas pelo GitHub Actions. O objetivo principal é capacitar os alunos a implementar workflows automatizados que otimizem processos de desenvolvimento, promovendo entregas rápidas e seguras. Durante o curso, abordaremos desde os conceitos básicos até técnicas mais avançadas, garantindo que os participantes tenham uma visão clara e prática da ferramenta.
 
